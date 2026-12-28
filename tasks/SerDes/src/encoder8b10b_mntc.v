@@ -156,5 +156,5 @@ module encoder_8b10b_mntc (
 
 endmodule
 
-`default_nettype none
+`default_nettype wire
  
